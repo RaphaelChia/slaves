@@ -1,0 +1,31 @@
+{
+  "mcpServers": {
+    "filmcraft": {
+      "command": "filmcraft-cli",
+      "args": ["mcp", "--project", "/absolute/path/to/project.fcproj"]
+    },
+    "Linear": {
+      "url": "https://mcp.linear.app/mcp"
+    },
+    "linear-aven": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.linear.app/mcp"]
+    },
+    "Utila": {
+      "url": "https://docs.utila.io/mcp"
+    },
+    "suipay": {
+      "command": "node",
+      "args": ["/absolute/path/to/suipay/packages/mcp/dist/bin/suipay.js", "--local"]
+    },
+    "suipay-dev": {
+      "url": "https://gateway-dev-ba84.up.railway.app/mcp"
+    },
+    "suidocs": {
+      "url": "https://sui.mcp.kapa.ai"
+    },
+    "whatsapp_business_tools": {
+      "url": "https://mcp.facebook.com/whatsapp_business_tools"
+    }
+  }
+}

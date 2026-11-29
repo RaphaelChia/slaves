@@ -1,0 +1,25 @@
+---
+description: Trace the user journey before restyling a control
+alwaysApply: true
+---
+
+# Journey before control
+
+Before proposing or implementing a UI change, name the journey that contains the control. Do this before answering.
+
+Walk:
+
+1. Entry — where the user starts the task.
+2. Intent peak — the step where they are trying to finish.
+3. Conversion — the step that should produce the business outcome.
+4. Declared success — the step the product currently treats as done.
+
+If conversion and declared success are different screens, the leak is the handoff. Fix the handoff before restyling the control on the later screen.
+
+## Example
+
+A publish switch on a package card looks too small. The wizard that creates the package ends with "Save package" and "Package saved as a draft", and photos are optional there even though a photo blocks publish. Intent peaks in the wizard. Success is declared at draft. Publish is a second task. The fix is the wizard's last step, not a bigger switch.
+
+## Skip
+
+Skip this trace for copy, color, spacing, and other changes that do not move a user through a task.
